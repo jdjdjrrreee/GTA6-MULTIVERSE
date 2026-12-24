@@ -2,7 +2,7 @@
 
 **Created by Over Lord | Early development**
 
-An independent fan-made single-player game modding project from Finland. The goal is to create a multiverse-inspired experience with custom characters, environments and gameplay mechanics.
+An independent fan-made single-player game modding project. The goal is to create a multiverse-inspired experience with custom characters, environments and gameplay mechanics.
 
 ## Planned features
 
